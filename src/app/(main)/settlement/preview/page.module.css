@@ -1,0 +1,38 @@
+/* Preview.module.css */
+.summaryBar {
+    display: flex;
+    gap: 2rem;
+    padding: 1.5rem;
+    background: white;
+    /* Fallback */
+    background: hsl(var(--card));
+    border-radius: var(--radius-lg);
+    border: 1px solid hsl(var(--border));
+    margin-bottom: 2rem;
+    align-items: center;
+}
+
+.summaryItem {
+    display: flex;
+    flex-direction: column;
+}
+
+.summaryLabel {
+    font-size: 0.75rem;
+    font-weight: 500;
+    color: hsl(var(--foreground) / 0.6);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.summaryValue {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: hsl(var(--primary));
+}
+
+.actions {
+    margin-left: auto;
+    display: flex;
+    gap: 1rem;
+}

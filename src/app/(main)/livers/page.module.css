@@ -1,0 +1,14 @@
+/* Livers.module.css */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.searchBar {
+    padding: 0.5rem 1rem;
+    border-radius: var(--radius-md);
+    border: 1px solid hsl(var(--input));
+    width: 300px;
+}

@@ -1,0 +1,78 @@
+/* Table.module.css */
+.container {
+    width: 100%;
+    overflow-x: auto;
+    border-radius: var(--radius-md);
+    border: 1px solid hsl(var(--border));
+}
+
+.table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    font-size: 0.875rem;
+}
+
+.thead {
+    background-color: hsla(var(--background) / 0.5);
+}
+
+.th {
+    padding: 0.75rem 1rem;
+    text-align: left;
+    font-weight: 600;
+    color: hsl(var(--foreground) / 0.7);
+    border-bottom: 1px solid hsl(var(--border));
+    white-space: nowrap;
+}
+
+.td {
+    padding: 0.75rem 1rem;
+    color: hsl(var(--foreground));
+    border-bottom: 1px solid hsl(var(--border));
+    vertical-align: middle;
+}
+
+.tr:last-child .td {
+    border-bottom: none;
+}
+
+.tr:hover {
+    background-color: hsla(var(--primary) / 0.03);
+}
+
+.avatar {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background-color: hsl(var(--primary) / 0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    color: hsl(var(--primary));
+    font-size: 0.75rem;
+}
+
+.statusBadge {
+    display: inline-flex;
+    padding: 0.125rem 0.625rem;
+    border-radius: 9999px;
+    font-size: 0.75rem;
+    font-weight: 500;
+}
+
+.statusActive {
+    background-color: hsla(var(--success) / 0.1);
+    color: hsl(var(--success));
+}
+
+.statusHiatus {
+    background-color: hsla(var(--warning) / 0.1);
+    color: hsl(var(--warning));
+}
+
+.statusRetired {
+    background-color: hsla(var(--destructive) / 0.1);
+    color: hsl(var(--destructive));
+}
